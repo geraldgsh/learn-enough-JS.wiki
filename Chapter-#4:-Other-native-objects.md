@@ -80,3 +80,35 @@ undefined
 > obj
 { first: 'foo', second: 'bar' }
 ```
+
+### 4.5.2 Exercises
+1. Extend the regex used in Listing 4.6 to include an apostrophe, so it matches, e.g., “wand’ring”. Hint: Combine the first reference regex at regex101 (Figure 4.11) with \w, an apostrophe, and the plus operator +.
+```javascript
+{ "d'": 1, "h'": 1, "e'": 3 }
+```
+
+2. Rewrite Listing 4.6 using Map (Section 6.1) instead of native JavaScript objects.
+```javascript
+// Unique words
+let uniques = new Map();
+// All words in the text
+let words = sonnet.match(/\w'+/g);
+
+// Iterate through `words` and build up an associative array of unique words.
+for (let i = 0; i < words.length; i++) {
+	let word = words[i];
+  
+	uniques.set(word, 0);
+	let currentValue = uniques.get(word)
+	uniques.set(word, currentValue + 1);
+  // if (uniques[word]) {
+  //   uniques[word] += 1;
+  // } else {
+  //   uniques[word] = 1;
+  // }
+}
+
+console.log(uniques)
+
+Map { "d'" => 1, "h'" => 1, "e'" => 1 }
+```
