@@ -45,3 +45,13 @@ undefined
 ```
 
 3. Write a forEach loop to print the values of the previous exercise.
+````javascript
+a.sort(function(a, b) { return a - b; }).forEach((a, b) => {
+  console.log(a)
+})
+8
+17
+42
+99
+undefined
+```
