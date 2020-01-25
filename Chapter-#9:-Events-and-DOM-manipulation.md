@@ -80,7 +80,7 @@ describe("Phrase", function() {
     });
   }
 }
-`
+
 ~/palindrome/index.js
 module.exports = Phrase;
 
