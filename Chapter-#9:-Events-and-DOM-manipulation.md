@@ -63,8 +63,8 @@ In order to make the result in Figure 9.12 easier to read, make the palindrome i
 ```
 
 2. To fix this issue, follow the procedure outlined in Box 8.2 and write a red test asserting that the empty string is not a palindrome (Listing 9.16), then confirm that the application code in Listing 9.17 gets the test green.
-````javascript
-~/palindrome/test/test.js
+```javascript
+/palindrome/test/test.js
 let assert = require("assert");
 let Phrase = require("../index.js");
 
@@ -81,8 +81,9 @@ describe("Phrase", function() {
   }
 }
 ```
+
 ```javascript
-~/palindrome/index.js
+/palindrome/index.js
 module.exports = Phrase;
 
 // Adds `reverse` to all strings.
